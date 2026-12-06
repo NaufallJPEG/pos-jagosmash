@@ -9,7 +9,7 @@
 Dibangun dengan Next.js App Router, TypeScript, Tailwind CSS, dan Prisma.
 
 [![CI](https://github.com/NaufallJPEG/pos-jagosmash/actions/workflows/ci.yml/badge.svg)](https://github.com/NaufallJPEG/pos-jagosmash/actions/workflows/ci.yml)
-[![Next.js](https://img.shields.io/badge/Next.js-16.4-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![Next.js](https://img.shields.io/badge/Next.js-16.5-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19.3-61DAFB?logo=react&logoColor=black)](https://react.dev)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
