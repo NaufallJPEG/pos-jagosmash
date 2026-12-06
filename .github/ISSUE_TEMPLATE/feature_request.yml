@@ -1,0 +1,58 @@
+name: Feature request
+description: Usulkan fitur atau peningkatan untuk JAGOSMASH POS.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih atas idenya! Jelaskan kebutuhan dan dampaknya agar fitur dapat diprioritaskan.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Masalah yang ingin diselesaikan
+      description: Kebutuhan atau kendala apa yang Anda alami?
+      placeholder: Saat ini saya kesulitan ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Solusi yang diusulkan
+      description: Bagaimana fitur ini sebaiknya bekerja?
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatif yang sudah dipertimbangkan
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area terkait
+      options:
+        - Dashboard
+        - POS / Transaksi
+        - Produk & Inventori
+        - Stringing
+        - Pelanggan
+        - Supplier & Pembelian
+        - Laporan
+        - Pengaturan
+        - Lainnya
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: Saya sudah mencari issue serupa sebelum membuat permintaan ini.
+          required: true
