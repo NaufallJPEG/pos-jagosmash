@@ -28,6 +28,12 @@ Proyek ini menekankan **design system yang konsisten**, **skema data yang lengka
 
 > **Catatan:** proyek ini sedang dalam pengembangan aktif. Dashboard saat ini menggunakan data contoh (mock), sedangkan autentikasi dan modul transaksi belum terhubung ke database.
 
+## Preview
+
+| Dashboard | Login |
+| :---: | :---: |
+| ![Dashboard JAGOSMASH POS](docs/screenshots/dashboard.png) | ![Login JAGOSMASH POS](docs/screenshots/login.png) |
+
 ## Cakupan Saat Ini
 
 | Area | Status |
@@ -76,6 +82,8 @@ pos-jagosmash/
 ├─ prisma/
 │  ├─ schema.prisma          # Skema database (13 model)
 │  └─ seed.ts                # Data demo untuk pengembangan
+├─ docs/
+│  └─ screenshots/           # Preview aplikasi untuk README
 ├─ public/
 │  └─ logo-jagosmash.jpg
 ├─ src/
